@@ -1,29 +1,17 @@
-# Design System
+# Senafas
 
-A tiny component playground for a team publishing components: flip the props,
-watch the live preview change, and copy the exact snippet that reproduces it —
-demo-branded as the fictional "Vitrine" kit.
+Merupakan sistem monitoring penggunaan obat untuk penyintas penyakit paru yang
+akan mengirimkan alert atau notifikasi minum obat sesuai jadwal yang sudah diatur
+oleh tenaga medis.
 
 ## Overview
-
-Design System is a small documentation site for a component kit. The homepage
-introduces the system — live specimens rendered by the real components, the
-team's working rules, and an index of everything the kit ships — and each of
-the three components (Button, Input, Card) gets its own page with a live
-playground, a prop reference table, and usage notes.
-
-The playground is the core of the template. Every documented prop becomes a
-real control — selects for unions, switches for booleans, text fields for
-strings — and changing one updates the rendered specimen instantly. Below the
-preview, the template snippet is regenerated on every change following one
-deterministic rule: required props always appear, optional props appear only
-when they differ from the component's default, and long tags wrap one
-attribute per line. The copy button puts exactly that markup on the clipboard.
-
-Each playground also remembers itself: the last configuration is stored in
-`localStorage` per component, restored on the next visit, and forgotten again
-by "Reset props". All copy, component metadata, and FAQ content live in two
-data files, so a team can rebrand the whole site without touching a component.
+Senafas merupakan aplikasi terintegrasi yang digunakan tenaga kesehatan untuk 
+mengawasi penggunaan obat bagi penyintas penyakit paru-paru. Senafas memiliki
+Fitur:
+ 1.   Daftar Pasien: Nama, No WA, Jadwal Minum Obat (misal: Senin-Sabtu jam 08:00 & 20:00), Fase Pengobatan (Intensif / Lanjutan), Nama PMO (Pengawas Menelan Obat)
+ 2.   Jadwal Otomatis: Sistem kirim WA tiap hari sesuai jadwal
+ 3.   Konfirmasi Pasien: Pasien balas "SUDAH" -> status tercatat di dashboard. Kalau gak balas dalam 2 jam, sistem kirim WA lagi ke PMO / Keluarga
+ 4.   Dashboard Nakes: Lihat siapa yang patuh, siapa yang bolong 2 hari berturut-turut, bisa export ke Excel buat laporan Puskesmas
 
 ## Features
 
